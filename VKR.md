@@ -16,7 +16,7 @@
 
 **Точка зрения:** маркетолог.
 
-[none]!(https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs1_BAS.png)<br>
-[none]!(https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs2_BAS.png)<br>
-[none]!(https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs3_BAS.png)<br>
-[none]!(https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs4_BAS.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs1_BAS.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs2_BAS.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs3_BAS.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs4_BAS.png)<br>
