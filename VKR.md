@@ -16,13 +16,17 @@
 
 **Точка зрения:** маркетолог.
 
-![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs1_BAS.png)<br>
-![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs2_BAS.png)<br>
-![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs3_BAS.png)<br>
-![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/Kurs4_BAS.png)<br>
-
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/01_A0.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/02_A0.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/03_A1.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/04_A2.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/05_A3.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/06_A31.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/07_A32.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/08_A33.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/09_A34.png)<br>
+![none](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/10_A4.png)<br>
 
 # Лабораторная работа №6
 
 * Завершение идентификации всех потоков:
-![none](http://www.plantuml.com/plantuml/png/dLFDRjD043vtdsALUm-qLmvj0uSWVgIeY4ilhhqqgzgxONSjX00f1Gg78XLnWLiHJs1GGXotRbzXzesOzTfWt8WWBgqoy_tCp7xUqYPG9arYeW-v60SgI6WO1rhJvsHj9mWF3vHCHTINiLJqqOWRHjQsbP9FVMKdHWW2fOgOQfTU4gzoMnXkdj50qnwSmQLz1PTGGDuZTNyWngdnxO_s69jJAF7lOa_0LGFlrTW7gMc1JrR1-r8O9UEEzvwmh-7AJY23xt0EC-JdzhJX3EuFn6Efai1mAJppCvJs3R8dS06PVGivgfHOEu75hy4UxjuB35CyYBasFFndOdztUFT_38ViISeLIvWm-ePdVKBiAQvKG8R7m6LfjLy6KzpntBv7eMmPVQCsjKV-dju89QPeF4V-0ifblCtbm-8jdJrr9wxaClY1ZUD6ehNjeDxt2sBcrODyStFZ__9lGroxrmV4PxWg8f5Hk6lXwZCxiKTOonlU7Rb_Y-bGyR6ZQi_zYhupvuiCv-l7Tuv5DTKxL2X-7sux36MAYHO7mpHcjSPP7QRSdTi7qHqSvcrLYiFW6bK6BtgK459_6JTVhA_NNq6xvCFUgJM99iGJNB4JMOAyfdKzbwHMyErk-WZvKyk1Eb5RXTXOYTX4c-vS7jMYhKOC1EcCxo7TLrwEwhuZ8ICUCPgmP9yfxN-4N8KnQnfc92DDjfY8qYJ-2G00)
