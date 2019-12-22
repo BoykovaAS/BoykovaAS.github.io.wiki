@@ -42,7 +42,7 @@
 1. Построение ERD (диаграммы классов без атрибутов) для всех ролей
 2. Загрузка модели и диаграммы классов в репозиторий
 * Завершение идентификации всех модулей:
-![none]()<br>
-[Код UML для модулей](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/ROLES.txt) 
+![none](http://www.plantuml.com/plantuml/png/bLJBJjj055tZhx2oJx-W2nwYcwfbaLPikXdiKJAA7z5u0g8FYTG4aAZ83tJPRQKqO1eI0hymyqSzLuv7cSQWLWZ5SywTSz-pcIacLJ-ElAmhaXwJBFQ3Y6MP_ydRs6P1jotJVXBkf54g_VsEKDpRs98oFIgHxGWcC4nboEKgzCKhLNOJ9TInppA_eR_h1trZSZqttnhUajyNIPWUbVnFFJCdUgmN-1kRaMzEzGE0UpssvZjftEDGJ6LMtlbHcNn8z2FqfsQWPtGokHa0ASo5NfXBCmG_0x-0Znmt2g1VSPuqbiflcEnojIwASF0_rrFzMzFv5tq1AyoWQKxC9JxXhr9vnOBws2Q8OQGd489dH3cYU529AtCEXDZXN-98uHIUPmWJCgkXjfHaYhUFrxoO0Ru7k31sFU7o8z0fML7rzGB87UnXInK7L-Xhy5Eg8X3qIKzmlgqqV4YFzHr9srwyviSj7l50YJIfRyOD4Y9axA_aUbUIFZabMmeCTE6cJtwicwrUJwQ7B5fFECVjYIvmleKtcp2rlXe5nxSjOT3XOJyIIVkVYzZQtMj2TLvEXAr22oknrrCY5XzPVILiySiPCcTKwAhu9gSEcvn6oIbogVwE1vr412nwrWMLqWmfKCgIqYxxM--wONSfKJnHpoldzHhLDe51WLOZVf-n0n7HphjQFedfEJ8zDnShdReYKUeyxHWvifNT2W-vL2AhQnAre2mWPOfOt8XcnDafFo646gVlpQMTW3GGB7hBrL4gk__PD2XH-6UqrsWQhfszeDy2vCWCRVEOR7F5mwSJyUipeNhYV4s2UbekF_byAYDl-Sg-_DniLY-gvoq_27JUJOSedpq7gnun1xIFZeCwRu33E6lh42khv-Bk8hbozOlWcjJDisDWHzE1dJbp26T47AgsjPxN4I7tOnuVS9cLXq388E8LeJffc7cRF0dxSVG7)<br>
+[Код UML для модулей](https://github.com/BoykovaAS/BoykovaAS.github.io/blob/master/MODULES.txt) 
 1. Построение ERD (диаграммы классов без атрибутов) для всех модулей
 2. Загрузка модели и диаграммы классов в репозиторий
